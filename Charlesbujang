@@ -356,15 +356,15 @@ end
 local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Footagesus/WindUI/refs/heads/main/dist/main.lua"))()
 
 local Window = WindUI:CreateWindow({
-    Title = "Zynn X Hub",
+    Title = "Benjamin",
     Icon = "lucide:mountain-snow",
-    Author = "by berlyy",
-    Folder = "By berlyy",
+    Author = "by Charless",
+    Folder = "By Charless",
     Size = UDim2.fromOffset(580, 460),
     Theme = "Midnight",
     Resizable = true,
     SideBarWidth = 200,
-    Watermark = "by berlyy",
+    Watermark = "by Charless",
     User = {
         Enabled = true,
         Anonymous = false,
@@ -801,7 +801,7 @@ Window:DisableTopbarButtons({
 
 -- Open button cantik
 Window:EditOpenButton({
-Title = "ZynnXExploit",
+Title = "Benjamin",
 Icon = "geist:logo-nuxt",
 CornerRadius = UDim.new(0,16),
 StrokeThickness = 2,
