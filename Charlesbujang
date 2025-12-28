@@ -520,7 +520,7 @@ local mountRoutes = {
     ["🏞 MOUNT Velora"] = "https://raw.githubusercontent.com/neeoXCode969/skil/refs/heads/main/velora.lua",
     ["⛰️ Sadewa City"] = "https://raw.githubusercontent.com/neeoXCode969/citya/refs/heads/main/Sadewacity.lua",
     ["🏞 MOUNT Sendang"] = "https://raw.githubusercontent.com/neeoXCode969/skil/refs/heads/main/sendang.lua",
-    ["❄️ Gunung H2C"] = "https://raw.githubusercontent.com/pratamaaa574-cmd/H2C/refs/heads/main/H2C.lua",
+    ["☄️ Gunung Akasha"] = "https://raw.githubusercontent.com/hujanp837-cyber/Akasha/refs/heads/main/2.lua",
     ["🏞 MOUNT Gemas"] = "https://raw.githubusercontent.com/neeoXCode969/skil/refs/heads/main/gemas.lua",
     ["⛰️ MOUNT Sangkala"] = "https://raw.githubusercontent.com/neeoXCode969/skil/refs/heads/main/sangkala.lua",
 }
